@@ -11,14 +11,13 @@ import {
   Clock,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import arekiImg from "../asset/arekiDistiller.jpg";
-import candleImg from "../asset/candleMachine.jpg";
-import cookStoveImg from "../asset/cookStove.jpg";
-import cornShellerImg from "../asset/cornSheller.jpg";
-import doughMixerImg from "../asset/doughMixer.jpg";
-import feedChopperImg from "../asset/feedChopper.jpg";
-import gearsImg from "../asset/Gears for Fabrication Machines.jpg";
-import riceHullerImg from "../asset/riceHuller.jpg";
+import img1 from "../asset/ለዶሮዎችዎ ምቾትና ለርስዎ ደግሞ የተሳለጠ የሥራ ሂደት በዘመናዊ ዲዛይን የተሰራ የዶሮ መኖሪያ view2.jpg";
+import img2 from "../asset/ለዶሮዎችዎ ምቾትና ለርስዎ ደግሞ የተሳለጠ የሥራ ሂደት በዘመናዊ ዲዛይን የተሰራ የዶሮ መኖሪያ.jpg";
+import img3 from "../asset/በተለያዩ መጠኖች ሻማዎችን ለማምረት የሚያስችል ከጠንካራ ብረት የተሰራና ለረጅም ጊዜ የሚያገለግል አስተማማኝ ማሽን.jpg";
+import img4 from "../asset/በአንድ ማሽን ብዙ ስራ! ጎመን ዘር፣ ቡና፣ በቆሎ እና ሌሎች እህሎችን በፍጥነት እና በጥራት ይፈጫል።.jpg";
+import img5 from "../asset/ይህ የሽንኩርት መፍጫ ማሽን ሽንኩርትን በአጭር ጊዜና በጥራት በመፍጨት 1.jpg";
+import img6 from "../asset/ይህ የሽንኩርት መፍጫ ማሽን ሽንኩርትን በአጭር ጊዜና በጥራት በመፍጨት 2.jpg";
+import homeVideo from "../asset/ይህ የሽንኩርት መፍጫ ማሽን ሽንኩርትን በአጭር ጊዜና በጥራት በመፍጨት video.mp4";
 
 // ─── Company Info ────────────────────────────────────────────────
 export const companyInfo = {
@@ -37,6 +36,9 @@ export const navLinks = [
   { key: "nav.gallery", path: "/gallery" },
   { key: "nav.contact", path: "/contact" },
 ];
+
+// ─── Hero Video ──────────────────────────────────────────────────
+export const heroVideoUrl = homeVideo;
 
 // ─── Social Links (placeholder for future) ───────────────────────
 export const socialLinks = {
@@ -192,70 +194,52 @@ export const productCategories = [
 // ─── Gallery Images ──────────────────────────────────────────────
 export const galleryImages = [
   {
-    src: arekiImg,
-    alt: "Areki distiller",
-    captionKey: "gallery.img1",
-    descKey: "gallery.img1.desc",
-    caption: "Areki distiller",
-    description: "Traditional Areki (local spirit) distillation equipment.",
+    src: img1,
+    alt: "የዶሮ መኖሪያ (Chicken House)",
+    captionKey: "gallery.new.img1",
+    descKey: "gallery.new.img1.desc",
+    caption: "የዶሮ መኖሪያ",
+    description: "ለዶሮዎችዎ ምቾትና ለርስዎ ደግሞ የተሳለጠ የሥራ ሂደት በዘመናዊ ዲዛይን የተሰራ የዶሮ መኖሪያ።",
   },
   {
-    src: candleImg,
-    alt: "Candle machine",
-    captionKey: "gallery.img2",
-    descKey: "gallery.img2.desc",
-    caption: "Candle-making machine",
-    description: "Industrial candle production machine made from steel.",
+    src: img2,
+    alt: "የዶሮ መኖሪያ 2 (Chicken House 2)",
+    captionKey: "gallery.new.img2",
+    descKey: "gallery.new.img2.desc",
+    caption: "የዶሮ መኖሪያ 2",
+    description: "ለዶሮዎችዎ ምቾትና ለርስዎ ደግሞ የተሳለጠ የሥራ ሂደት በዘመናዊ ዲዛይን የተሰራ የዶሮ መኖሪያ።",
   },
   {
-    src: cookStoveImg,
-    alt: "Cook stove",
-    captionKey: "gallery.img3",
-    descKey: "gallery.img3.desc",
-    caption: "Cook stove",
-    description: "Heavy-duty cook stove combining steel and clay components.",
+    src: img3,
+    alt: "የሻማ ማሽን (Candle Machine)",
+    captionKey: "gallery.new.img3",
+    descKey: "gallery.new.img3.desc",
+    caption: "የሻማ መሥሪያ ማሽን",
+    description: "በተለያዩ መጠኖች ሻማዎችን ለማምረት የሚያስችል ከጠንካራ ብረት የተሰራና ለረጅም ጊዜ የሚያገለግል አስተማማኝ ማሽን።",
   },
   {
-    src: cornShellerImg,
-    alt: "Corn sheller",
-    captionKey: "gallery.img4",
-    descKey: "gallery.img4.desc",
-    caption: "Corn sheller",
-    description: "Mechanized corn sheller for separating kernels from cobs.",
+    src: img4,
+    alt: "የእህል መፍጫ (Grain Mill)",
+    captionKey: "gallery.new.img4",
+    descKey: "gallery.new.img4.desc",
+    caption: "የእህል መፍጫ",
+    description: "በአንድ ማሽን ብዙ ስራ! ጎመን ዘር፣ ቡና፣ በቆሎ እና ሌሎች እህሎችን በፍጥነት እና በጥራት ይፈጫል።",
   },
   {
-    src: doughMixerImg,
-    alt: "Dough mixer",
-    captionKey: "gallery.img5",
-    descKey: "gallery.img5.desc",
-    caption: "Dough mixer",
-    description: "Commercial stainless-steel dough mixer for bakeries.",
+    src: img5,
+    alt: "የሽንኩርት መፍጫ (Onion Grinder)",
+    captionKey: "gallery.new.img5",
+    descKey: "gallery.new.img5.desc",
+    caption: "የሽንኩርት መፍጫ 1",
+    description: "ይህ የሽንኩርት መፍጫ ማሽን ሽንኩርትን በአጭር ጊዜና በጥራት ይፈጫል።",
   },
   {
-    src: feedChopperImg,
-    alt: "Feed chopper",
-    captionKey: "gallery.img6",
-    descKey: "gallery.img6.desc",
-    caption: "Feed chopper",
-    description:
-      "Machine for chopping livestock feed and agricultural residues.",
-  },
-  {
-    src: gearsImg,
-    alt: "Gears for fabrication machines",
-    captionKey: "gallery.img7",
-    descKey: "gallery.img7.desc",
-    caption: "Gears for fabrication machines",
-    description: "High-precision gears used in metal fabrication machinery.",
-  },
-  {
-    src: riceHullerImg,
-    alt: "Rice huller",
-    captionKey: "gallery.img8",
-    descKey: "gallery.img8.desc",
-    caption: "Rice huller",
-    description:
-      "Rice huller machine for milling and removing husks from rice.",
+    src: img6,
+    alt: "የሽንኩርት መፍጫ 2 (Onion Grinder 2)",
+    captionKey: "gallery.new.img6",
+    descKey: "gallery.new.img6.desc",
+    caption: "የሽንኩርት መፍጫ 2",
+    description: "ይህ የሽንኩርት መፍጫ ማሽን ሽንኩርትን በአጭር ጊዜና በጥራት ይፈጫል።",
   },
 ];
 

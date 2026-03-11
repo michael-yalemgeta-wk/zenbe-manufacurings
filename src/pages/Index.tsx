@@ -1,10 +1,10 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
-import { Phone, Mail, ArrowRight } from "lucide-react";
+import { Phone, Mail, ArrowRight, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Layout from "@/components/Layout";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { companyInfo, homeProducts, whyUsItems } from "@/lib/siteData";
+import { companyInfo, homeProducts, whyUsItems, galleryImages, heroVideoUrl } from "@/lib/siteData";
 import gsap from "gsap";
 
 const Index = () => {
@@ -31,6 +31,8 @@ const Index = () => {
     });
     return () => ctx.revert();
   }, []);
+
+  const previewImages = galleryImages.slice(0, 4);
 
   return (
     <Layout>
@@ -64,6 +66,53 @@ const Index = () => {
                   {t("hero.contactUs")}
                 </Button>
               </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Vertical Video Showcase Section */}
+      <section className="py-20 relative overflow-hidden bg-secondary/10">
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 blur-[120px] rounded-full pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-1/4 h-1/2 bg-accent/5 blur-[100px] rounded-full pointer-events-none" />
+
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+            {/* Text Content (Left) */}
+            <div className="flex-1 text-center lg:text-left">
+              <div className="w-14 h-14 rounded-full bg-primary/20 flex items-center justify-center mx-auto lg:mx-0 mb-6">
+                <Play className="w-6 h-6 text-primary fill-primary" />
+              </div>
+              <h2 className="font-heading text-3xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+                {t("home.video.heading")}
+              </h2>
+              <p className="font-body text-muted-foreground text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                {t("home.video.sub")}
+              </p>
+            </div>
+
+            {/* Video Container (Right) */}
+            <div className="flex-1 w-full max-w-sm mx-auto lg:mx-0 lg:max-w-md relative">
+              <div className="glass p-2 rounded-[2rem] shadow-2xl relative z-10 overflow-hidden transform transition-transform duration-500 hover:scale-[1.02]">
+                <div className="relative rounded-[1.5rem] overflow-hidden aspect-[9/16] bg-black">
+                  <video
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    controls={false}
+                    controlsList="nodownload nofullscreen noremoteplayback"
+                    disablePictureInPicture
+                    disableRemotePlayback
+                    className="absolute inset-0 w-full h-full object-cover pointer-events-none"
+                  >
+                    <source src={heroVideoUrl} type="video/mp4" />
+                  </video>
+                </div>
+              </div>
+              {/* Decorative blobs behind video */}
+              <div className="absolute -top-6 -right-6 w-32 h-32 bg-primary/20 rounded-full blur-2xl z-0" />
+              <div className="absolute -bottom-8 -left-8 w-40 h-40 bg-accent/20 rounded-full blur-2xl z-0" />
             </div>
           </div>
         </div>
@@ -123,6 +172,43 @@ const Index = () => {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Gallery Preview */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-3">
+              {t("home.gallery.heading1")} <span className="text-gradient">{t("home.gallery.heading2")}</span>
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {previewImages.map((img, i) => (
+              <Link to="/gallery" key={i} className="glass rounded-xl overflow-hidden group flex flex-col">
+                <div className="relative overflow-hidden aspect-[4/3]">
+                  <img
+                    src={img.src}
+                    alt={img.alt}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-3">
+                  <h3 className="font-ui text-xs font-semibold text-foreground">{t(img.captionKey)}</h3>
+                  <p className="font-body text-[11px] text-muted-foreground mt-0.5 line-clamp-2">{t(img.descKey)}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <Link to="/gallery">
+              <Button variant="ghost" className="font-ui gap-2 text-primary hover:text-primary hover:bg-primary/10">
+                {t("home.gallery.viewAll")}
+                <ArrowRight className="w-4 h-4" />
+              </Button>
+            </Link>
           </div>
         </div>
       </section>

@@ -47,6 +47,15 @@ export const translations: Record<Language, Record<string, string>> = {
     "home.why4.title": "Fast Turnaround",
     "home.why4.desc": "Efficient workflow to meet your deadlines",
 
+    // Video section
+    "home.video.heading": "Tired of chopping onions by hand? Takes too much time?",
+    "home.video.sub": "This onion grinding machine crushes onions quickly and with high quality, making it the preferred choice for hotels, restaurants, and any food business. Made of strong steel and a reliable machine that will serve for a long time, its operation is extremely simple and it is designed to be easy to clean.",
+
+    // Gallery preview
+    "home.gallery.heading1": "From Our",
+    "home.gallery.heading2": "Workshop",
+    "home.gallery.viewAll": "View Full Gallery",
+
     // CTA strip
     "home.cta.heading": "Ready to start your project?",
     "home.cta.sub": "Get in touch for a free consultation and quote.",
@@ -142,6 +151,18 @@ export const translations: Record<Language, Record<string, string>> = {
     "gallery.img7.desc": "Heavy industrial equipment manufactured at our workshop.",
     "gallery.img8": "Turning Process",
     "gallery.img8.desc": "Metal turning process on the lathe machine.",
+    "gallery.new.img1": "Chicken House",
+    "gallery.new.img1.desc": "Designed to provide adequate air and light for your chickens, with an easy-to-clean design. Suitable for broilers, layers, and various breeding purposes. A reliable choice to make your farming effective!",
+    "gallery.new.img2": "Chicken House",
+    "gallery.new.img2.desc": "Designed to provide adequate air and light for your chickens, with an easy-to-clean design. Suitable for broilers, layers, and various breeding purposes. A reliable choice to make your farming effective!",
+    "gallery.new.img3": "Candle Making Machine",
+    "gallery.new.img3.desc": "A robust and durable machine made of strong steel for producing candles of various sizes. Simple to operate, produces multiple candles at once, and features an easy-to-clean design.",
+    "gallery.new.img4": "Grain Mill",
+    "gallery.new.img4.desc": "Many tasks in one machine! Grinds cabbage seeds, coffee, corn, and other grains quickly and with high quality. Equipped with a powerful motor, durable for both commercial and home use.",
+    "gallery.new.img5": "Onion Grinder",
+    "gallery.new.img5.desc": "Tired of chopping onions by hand? Takes too much time? This onion grinding machine crushes onions quickly and with high quality, making it the preferred choice for hotels, restaurants, and any food business.",
+    "gallery.new.img6": "Onion Grinder",
+    "gallery.new.img6.desc": "A modern onion grinding machine that saves your time and energy. Grinds onions quickly and with high quality, making it ideal for hotels, restaurants, and any food business.",
 
     // Contact page
     "contact.heading1": "Contact",
@@ -209,6 +230,15 @@ export const translations: Record<Language, Record<string, string>> = {
     "home.why3.desc": "በትክክለኛ ዝርዝርዎ መሰረት እናመርታለን",
     "home.why4.title": "ፈጣን አገልግሎት",
     "home.why4.desc": "የእርስዎን ቀነ-ገደብ ለማሟላት ቀልጣፋ የስራ ሂደት",
+
+    // Video section
+    "home.video.heading": "ሽንኩርት በእጅ መክተፍ ይድክማል? ጊዜም ይወስዳል?",
+    "home.video.sub": "ይህ የሽንኩርት መፍጫ ማሽን ሽንኩርትን በአጭር ጊዜና በጥራት በመፍጨት ለሆቴሎች፣ ለሬስቶራንቶች እና ለማንኛውም የምግብ ንግድ ስራ ተመራጭ ነው። ከጠንካራ ብረት የተሰራና ለረጅም ጊዜ የሚያገለግል አስተማማኝ ማሽን ፣ አሰራሩ እጅግ ቀላል ከመሆኑም በላይ ለማጽዳት ምቹ ሆኖ የተዘጋጀ ነው።",
+
+    // Gallery preview
+    "home.gallery.heading1": "ከወርክሾፓችን",
+    "home.gallery.heading2": "ስራዎች",
+    "home.gallery.viewAll": "ሙሉ ማዕከለ-ስዕላት ይመልከቱ",
 
     // CTA strip
     "home.cta.heading": "ፕሮጀክትዎን ለመጀመር ዝግጁ ነዎት?",
@@ -305,6 +335,18 @@ export const translations: Record<Language, Record<string, string>> = {
     "gallery.img7.desc": "በወርክሾፓችን የተሰራ ከባድ የኢንዱስትሪ መሳሪያ።",
     "gallery.img8": "የማዞሪያ ሂደት",
     "gallery.img8.desc": "በቶርኖ ማሽን ላይ የብረት ማዞሪያ ሂደት።",
+    "gallery.new.img1": "የዶሮ መኖሪያ",
+    "gallery.new.img1.desc": "ለዶሮዎችዎ በቂ አየርና ብርሃን እንዲያገኙ ተደርጎ የተሰራ፣ የጽዳት ሥራን ቀላል በሚያደርግ ዲዛይን የተዘጋጀ፤ ለዶሮ ማደለቢያ፣ ለእንቁላል ጣይ ዶሮዎች እና ለተለያዩ የእርባታ ስራዎች ተስማሚ። የእርባታ ስራዎን ውጤታማ የሚያደርግ አስተማማኝ ምርጫ!",
+    "gallery.new.img2": "የዶሮ መኖሪያ",
+    "gallery.new.img2.desc": "ለዶሮዎችዎ በቂ አየርና ብርሃን እንዲያገኙ ተደርጎ የተሰራ፣ የጽዳት ሥራን ቀላል በሚያደርግ ዲዛይን የተዘጋጀ፤ ለዶሮ ማደለቢያ፣ ለእንቁላል ጣይ ዶሮዎች እና ለተለያዩ የእርባታ ስራዎች ተስማሚ። የእርባታ ስራዎን ውጤታማ የሚያደርግ አስተማማኝ ምርጫ!",
+    "gallery.new.img3": "የሻማ መሥሪያ ማሽን",
+    "gallery.new.img3.desc": "በተለያዩ መጠኖች ሻማዎችን ለማምረት የሚያስችል ከጠንካራ ብረት የተሰራና ለረጅም ጊዜ የሚያገለግል አስተማማኝ ማሽን። አሰራሩ ቀላልና ልዩ ልምድ የማይጠይቅ በመሆኑ ለማንኛውም ሰው ምቹ ነው። በአንድ ጊዜ በርካታ ሻማዎችን ማምረት የሚያስችል ሲሆን፣ ለቤት ውስጥም ሆነ ለድርጅት ስራ ይሆናል። ለአያያዝ ምቹና በቀላሉ ሊጸዳ የሚችል ዲዛይን አለው።",
+    "gallery.new.img4": "የእህል መፍጫ",
+    "gallery.new.img4.desc": "በአንድ ማሽን ብዙ ስራ! ጎመን ዘር፣ ቡና፣ በቆሎ እና ሌሎች እህሎችን በፍጥነት እና በጥራት ይፈጫል። ኃይለኛ ሞተር የተገጠመለት፣ ለረጅም ጊዜ የሚያገለግል ጥንካሬ ያለው ለንግድም ሆነ ለቤት አጠቃቀም ተስማሚ። ልዩ ልምድ የማይጠይቅና ለማጽዳት ምቹ። የመፍጫ ንግድ ለመጀመር አስተማማኝ ምርጫ!",
+    "gallery.new.img5": "የሽንኩርት መፍጫ",
+    "gallery.new.img5.desc": "ሽንኩርት በእጅ መክተፍ ይድክማል? ጊዜም ይወስዳል? ይህ የሽንኩርት መፍጫ ማሽን ሽንኩርትን በአጭር ጊዜና በጥራት በመፍጨት ለሆቴሎች፣ ለሬስቶራንቶች እና ለማንኛውም የምግብ ንግድ ስራ ተመራጭ ነው። ከጠንካራ ብረት የተሰራና ለረጅም ጊዜ የሚያገለግል አስተማማኝ ማሽን ፣ አሰራሩ እጅግ ቀላል ከመሆኑም በላይ ለማጽዳት ምቹ ሆኖ የተዘጋጀ ነው።",
+    "gallery.new.img6": "የሽንኩርት መፍጫ",
+    "gallery.new.img6.desc": "ጊዜዎንና ጉልበትዎን የሚቀንስ ዘመናዊ የሽንኩርት መፍጫ ማሽን፦ ሽንኩርትን በአጭር ጊዜና በጥራት በመፍጨት ለሆቴሎች፣ ለሬስቶራንቶች እና ለማንኛውም የምግብ ንግድ ስራ ተመራጭ ነው። ከጠንካራ ብረት የተሰራና ለረጅም ጊዜ የሚያገለግል አስተማማኝ ማሽን ፣ አሰራሩ እጅግ ቀላል ከመሆኑም በላይ ለማጽዳት ምቹ ሆኖ የተዘጋጀ ነው።",
 
     // Contact page
     "contact.heading1": "ያግኙን",
