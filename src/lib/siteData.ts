@@ -1,16 +1,16 @@
 import {
-  Cog,
-  Wrench,
-  Shield,
-  Zap,
-  Settings,
-  Hammer,
   Target,
   Eye,
   Award,
   Clock,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import {
+  LatheIcon, MillingIcon, PressIcon, DrillIcon, 
+  CornShellerIcon, CandleIcon, DoughMixerIcon, DistillerIcon, 
+  FeedChopperIcon, CookStoveIcon, RiceHullerIcon, GearsIcon, 
+  SparePartsIcon, ShaftIcon, BoltsIcon, MetalPartsIcon
+} from "../components/CustomIcons";
 import img1 from "../asset/ለዶሮዎችዎ ምቾትና ለርስዎ ደግሞ የተሳለጠ የሥራ ሂደት በዘመናዊ ዲዛይን የተሰራ የዶሮ መኖሪያ view2.jpg";
 import img2 from "../asset/ለዶሮዎችዎ ምቾትና ለርስዎ ደግሞ የተሳለጠ የሥራ ሂደት በዘመናዊ ዲዛይን የተሰራ የዶሮ መኖሪያ.jpg";
 import img3 from "../asset/በተለያዩ መጠኖች ሻማዎችን ለማምረት የሚያስችል ከጠንካራ ብረት የተሰራና ለረጅም ጊዜ የሚያገለግል አስተማማኝ ማሽን.jpg";
@@ -51,20 +51,20 @@ export const socialLinks = {
 export const homeProducts: {
   titleKey: string;
   descKey: string;
-  icon: LucideIcon;
+  icon: any;
 }[] = [
-  { titleKey: "home.product1.title", descKey: "home.product1.desc", icon: Cog },
+  { titleKey: "home.product1.title", descKey: "home.product1.desc", icon: SparePartsIcon },
   {
     titleKey: "home.product2.title",
     descKey: "home.product2.desc",
-    icon: Wrench,
+    icon: ShaftIcon,
   },
   {
     titleKey: "home.product3.title",
     descKey: "home.product3.desc",
-    icon: Shield,
+    icon: BoltsIcon,
   },
-  { titleKey: "home.product4.title", descKey: "home.product4.desc", icon: Zap },
+  { titleKey: "home.product4.title", descKey: "home.product4.desc", icon: MetalPartsIcon },
 ];
 
 // ─── Home Page: Why Choose Us ────────────────────────────────────
@@ -80,7 +80,7 @@ export const products: {
   titleKey: string;
   descKey: string;
   category: string;
-  icon: LucideIcon;
+  icon: any;
   materials: string;
 }[] = [
   // Workshop Machines
@@ -88,28 +88,28 @@ export const products: {
     titleKey: "products.lathe.title",
     descKey: "products.lathe.desc",
     category: "machines",
-    icon: Settings,
+    icon: LatheIcon,
     materials: "Industrial Grade Steel",
   },
   {
     titleKey: "products.milling.title",
     descKey: "products.milling.desc",
     category: "machines",
-    icon: Settings,
+    icon: MillingIcon,
     materials: "Industrial Grade Steel",
   },
   {
     titleKey: "products.press.title",
     descKey: "products.press.desc",
     category: "machines",
-    icon: Settings,
+    icon: PressIcon,
     materials: "Industrial Grade Steel",
   },
   {
     titleKey: "products.drill.title",
     descKey: "products.drill.desc",
     category: "machines",
-    icon: Settings,
+    icon: DrillIcon,
     materials: "Industrial Grade Steel",
   },
 
@@ -118,49 +118,49 @@ export const products: {
     titleKey: "products.cornSheller.title",
     descKey: "products.cornSheller.desc",
     category: "products",
-    icon: Cog,
+    icon: CornShellerIcon,
     materials: "Steel, Iron",
   },
   {
     titleKey: "products.candleMachine.title",
     descKey: "products.candleMachine.desc",
     category: "products",
-    icon: Cog,
+    icon: CandleIcon,
     materials: "Steel, Aluminum",
   },
   {
     titleKey: "products.doughMixer.title",
     descKey: "products.doughMixer.desc",
     category: "products",
-    icon: Cog,
+    icon: DoughMixerIcon,
     materials: "Stainless Steel",
   },
   {
     titleKey: "products.arekiDistiller.title",
     descKey: "products.arekiDistiller.desc",
     category: "products",
-    icon: Cog,
+    icon: DistillerIcon,
     materials: "Copper, Steel",
   },
   {
     titleKey: "products.feedChopper.title",
     descKey: "products.feedChopper.desc",
     category: "products",
-    icon: Cog,
+    icon: FeedChopperIcon,
     materials: "Steel, Iron",
   },
   {
     titleKey: "products.cookStove.title",
     descKey: "products.cookStove.desc",
     category: "products",
-    icon: Zap,
+    icon: CookStoveIcon,
     materials: "Steel, Clay",
   },
   {
     titleKey: "products.riceHuller.title",
     descKey: "products.riceHuller.desc",
     category: "products",
-    icon: Cog,
+    icon: RiceHullerIcon,
     materials: "Steel, Iron",
   },
 
@@ -169,7 +169,7 @@ export const products: {
     titleKey: "products.gears.title",
     descKey: "products.gears.desc",
     category: "gears",
-    icon: Wrench,
+    icon: GearsIcon,
     materials: "Steel, Alloy",
   },
 
@@ -178,7 +178,7 @@ export const products: {
     titleKey: "products.spareparts.title",
     descKey: "products.spareparts.desc",
     category: "spareparts",
-    icon: Hammer,
+    icon: SparePartsIcon,
     materials: "Various Metals",
   },
 ];
